@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": [
+    ".opencode/plugins/graphify.js"
+  ],
+  "instructions": [
+    "AGENTS.md",
+    "SESSION_HANDOFF.md",
+    "SESSION_STATE.json",
+    ".planning/STATE.md",
+    ".planning/ROADMAP.md",
+    "graphify-out/GRAPH_REPORT_LEAN.md"
+  ]
+}

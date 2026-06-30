@@ -1,0 +1,15 @@
+{
+  "name": "graphify-dev-kit",
+  "version": "1.0.0",
+  "description": "Graphify + Opencode development workflow",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/bootstrap-context.js && node scripts/watch-graph.js",
+    "dev:safe": "SAFE_MODE=true node scripts/bootstrap-context.js && node scripts/watch-graph.js",
+    "exit": "node scripts/exit-session.js",
+    "reset": "node scripts/reset-graph.js"
+  },
+  "dependencies": {
+    "chokidar": "^5.0.0"
+  }
+}

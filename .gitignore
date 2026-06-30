@@ -1,0 +1,12 @@
+node_modules/
+
+graphify-out/
+
+SESSION_HANDOFF.md
+SESSION_STATE.json
+
+.handoff.lock
+.watcher.pid
+
+.DS_Store
+Thumbs.db
